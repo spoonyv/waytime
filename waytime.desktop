@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Screen Blanking Timeout
 Comment=Set screen blanking timeout
-Exec=python3 /opt/waytime/waytime.py
+Exec=python3 /home/user/Documents/code/waytime/waytime.py
 Icon=preferences-desktop-display
 Type=Application
 Categories=Settings;

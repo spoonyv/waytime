@@ -14,11 +14,14 @@ waytime fixes both: it gives you a slider to pick a timeout (or disable blanking
 ## Install
 
 ```bash
-sudo cp waytime.py /opt/waytime/waytime.py
-sudo cp waytime.desktop /usr/share/applications/waytime.desktop
+git clone https://github.com/spoonyv/waytime.git
+cd waytime
+sudo cp waytime.desktop /usr/share/applications/
 ```
 
-Or just run it directly from wherever you cloned it:
+The `.desktop` file expects the repo at `~/Documents/code/waytime/`. Edit the `Exec` path in `waytime.desktop` if you clone it elsewhere.
+
+Or just run it directly:
 
 ```
 python3 waytime.py
