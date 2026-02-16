@@ -53,7 +53,7 @@ def save_and_restart(seconds):
     if seconds is not None:
         subprocess.Popen(
             ["swayidle", "-w", "timeout", str(seconds),
-             "wlopm --off *", "resume", "wlopm --on *"],
+             "wlopm --off \\*", "resume", "wlopm --on \\*"],
             start_new_session=True,
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
